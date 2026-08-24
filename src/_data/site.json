@@ -1,0 +1,11 @@
+{
+    "title": "Griffin Heier",
+    "author": "Griffin Heier",
+    "tagline": "A summary of my works, published and ongoing, as well as relevant papers for my field.",
+    "nav": [
+        { "label": "Home", "url": "/" },
+        { "label": "Papers", "url": "/papers/" },
+        { "label": "Jobs", "url": "/jobs/" },
+        { "label": "CV", "url": "/cv/" }
+    ]
+}

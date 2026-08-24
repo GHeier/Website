@@ -1,0 +1,15 @@
+---
+title: Papers
+layout: base.njk
+permalink: /papers/
+---
+
+<h1>Papers</h1>
+
+{% for item in papers | sort(true, false, "date") %}
+<article>
+  <span class="source">[{{ item.source }}]</span>
+  <a href="{{ item.url }}">{{ item.title }}</a>
+  <time>{{ item.date }}</time>
+</article>
+{% endfor %}

@@ -1,0 +1,98 @@
+:root,
+:root:not([data-theme=dark]) {
+  --pico-background-color: #ffffff;
+  --pico-color: #333333;
+  --pico-primary: #667eea;
+  --pico-font-family: system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --muted: #888;
+}
+
+body > header nav {
+  display: flex;
+  gap: 0;
+  margin-top: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+}
+
+body > header nav a {
+  flex: 1;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+body > header nav a:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+
+footer {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.source {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+time {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+body > header {
+  max-width: 100% !important;
+  width: 100%;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+}
+
+.title {
+  color: white;
+}
+
+.cv-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.cv-section {
+  margin-bottom: 2rem;
+}
+
+.cv-section h3 {
+  color: #667eea;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.cv-item {
+  margin-bottom: 1.5rem;
+}
+
+.cv-item-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.cv-item-title {
+  font-weight: bold;
+}
+
+.cv-item-location {
+  font-style: italic;
+}

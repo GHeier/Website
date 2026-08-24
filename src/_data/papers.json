@@ -1,0 +1,14 @@
+[
+  {
+    "source": "example",
+    "title": "An interesting article",
+    "url": "https://example.com",
+    "date": "2026-08-08"
+  },
+  {
+    "source": "PRB example",
+    "title": "A terrible article",
+    "url": "https://poop.com",
+    "date": "2021-08-08"
+  }
+]

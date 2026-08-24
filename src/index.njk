@@ -1,0 +1,20 @@
+---
+title: Home
+layout: base.njk
+---
+
+
+<div style="margin-bottom: 24px;">
+Theoretical physicist specializing in strongly correlated systems. My doctorate was spent studying unconventional superconductivity and my first postdoc is working on strange metallic behavior.
+</div>
+
+<h3>My Most Impactful Papers</h3>
+
+{% for item in mypapers | sort(true, false, "date") %}
+<article>
+  <span class="source">[{{ item.source }}]</span>
+  <a href="{{ item.url }}">{{ item.title }}</a>
+  <time>{{ item.date }}</time>
+</article>
+{% endfor %}
+
