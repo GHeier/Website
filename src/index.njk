@@ -3,18 +3,39 @@ title: Home
 layout: base.njk
 ---
 
+<div class="home">
 
-<div style="margin-bottom: 24px;">
-Theoretical physicist specializing in strongly correlated systems. My doctorate was spent studying unconventional superconductivity and my first postdoc is working on strange metallic behavior.
+
+  <h3> Theoretical Physicist, CNRS Institute Neel, Grenoble FR </h3>
+
+  <div class="intro">
+    <p class="intro-text">
+      I specialize in strongly correlated electron systems. My doctoral work focused on modeling unconventional superconductivity within a computationally feasible framework, and my current postdoctoral research examines strange metallic behavior — in particular, the magnetic-field divergences observed in the cuprate strange metal phase, studied using the Finite Temperature Lanczos Method.
+    </p>
+
+    <img class="intro-photo" src="/images/mypic.jpeg" alt="Portrait photo">
+  </div>
+
+  <h3>Selected Publications</h3>
+
+  {% for item in mypapers | sort(true, false, "date") %}
+  <article class="publication">
+    <div class="publication-info">
+      <span class="source">[{{ item.source }}]</span>
+      <a href="{{ item.url }}">{{ item.title }}</a>
+      <time>{{ item.date }}</time>
+    </div>
+    <p class="publication-commentary">{{ item.commentary }}</p>
+  </article>
+  {% endfor %}
+
+  <h3>Selected Repositories</h3>
+
+  {% for repo in repos %}
+  <article class="repo">
+    <a class="repo-name" href="{{ repo.url }}">{{ repo.name }}</a>
+    <p class="repo-description">{{ repo.description }}</p>
+  </article>
+  {% endfor %}
 </div>
-
-<h3>My Most Impactful Papers</h3>
-
-{% for item in mypapers | sort(true, false, "date") %}
-<article>
-  <span class="source">[{{ item.source }}]</span>
-  <a href="{{ item.url }}">{{ item.title }}</a>
-  <time>{{ item.date }}</time>
-</article>
-{% endfor %}
 

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "FFirefly",
+    "url": "https://github.com/GHeier/FFirefly",
+    "description": "Computational physics package/workflow. Contains many prewritten workflows for strongly correlated systems. Easy to use"
+  },
+  {
+    "name": "HydroToDo",
+    "url": "https://github.com/GHeier/HydroToDo",
+    "description": "Terminal ToDo list with lots of features"
+  }
+]

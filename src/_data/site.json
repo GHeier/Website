@@ -5,7 +5,6 @@
     "nav": [
         { "label": "Home", "url": "/" },
         { "label": "Papers", "url": "/papers/" },
-        { "label": "Jobs", "url": "/jobs/" },
         { "label": "CV", "url": "/cv/" }
     ]
 }
